@@ -1,0 +1,10 @@
+name : GitHub exmple
+on:
+ push:
+  bramches: [main]
+jobs:
+ demo:
+  runs-on: ubuntu-latest
+  steps:
+   - name: Checkout repository
+    run: echo "Test.java"
